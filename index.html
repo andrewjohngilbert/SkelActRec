@@ -23,13 +23,13 @@
   <meta property="og:url" content="https://andrewjohngilbert.github.io/SkelActRec/">
   <meta property="og:title" content="Generative Data Augmentation for Skeleton Action Recognition">
   <meta property="og:description" content="FG&#x27;26 2026. Conditional diffusion-based skeleton augmentation with GRM + sampling-time dropout improves recognition under limited data.">
-  <meta property="og:image" content="https://andrewjohngilbert.github.io/SkelActRec/assets/SkelActRec-Teaser.jpg">
-  <meta property="og:image:width" content="4257">
-  <meta property="og:image:height" content="1132">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/SkelActRec/assets/web/SkelActRec-Teaser.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="510">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Generative Data Augmentation for Skeleton Action Recognition">
   <meta name="twitter:description" content="FG&#x27;26 2026. Conditional diffusion-based skeleton augmentation with GRM + sampling-time dropout improves recognition under limited data.">
-  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/SkelActRec/assets/SkelActRec-Teaser.jpg">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/SkelActRec/assets/web/SkelActRec-Teaser.jpg">
 
   <!-- Google Scholar -->
   <meta name="citation_title" content="Generative Data Augmentation for Skeleton Action Recognition">
@@ -70,7 +70,7 @@
       "name": "20th IEEE International Conference on Automatic Face and Gesture Recognition (FG'26)"
     },
     "url": "https://andrewjohngilbert.github.io/SkelActRec/",
-    "image": "https://andrewjohngilbert.github.io/SkelActRec/assets/SkelActRec-Teaser.jpg",
+    "image": "https://andrewjohngilbert.github.io/SkelActRec/assets/web/SkelActRec-Teaser.jpg",
     "description": "We propose a conditional diffusion-based generative augmentation pipeline for skeleton action recognition. A Transformer encoder–decoder diffusion model conditioned on action labels synthesizes diverse, high-fidelity skeleton sequences. A Generative Refinement Module (GRM) and sampling-time dropout balance fidelity and diversity, improving downstream recognition accuracy in few-shot and full-data settings.",
     "keywords": [
       "Skeleton Action Recognition",
@@ -148,7 +148,7 @@
   <section class="section is-tight">
     <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/SkelActRec-Teaser.jpg" alt="Conditional diffusion for skeleton augmentation (overview)" width="4257" height="1132">
+      <a href="assets/SkelActRec-Teaser.jpg" target="_blank" rel="noopener" title="Open the full-size figure"><img src="assets/web/SkelActRec-Teaser.jpg" alt="Conditional diffusion for skeleton augmentation (overview)" width="1920" height="510"></a>
       <p class="figure-caption is-long">Overview of our approach. With only a small set of labelled skeleton sequences, the model generates diverse and high-fidelity samples. When combined with a reduced amount of real data for training, these synthetic samples enable our skeleton action recognisers to achieve performance close to the state of the art on HumanAct12 and Refined NTU RGB+D.</p>
     </div>
   </div>
@@ -179,7 +179,7 @@
       <h2 class="title is-3">Method Overview</h2>
       <p class="figure-caption is-long">The model uses a Transformer conditional encoder (label + timestep) and a Transformer decoder that denoises a noise-corrupted skeleton sequence.
         An auxiliary classifier encourages label-consistent generation. Sampling-time dropout increases diversity, while the GRM filters low-fidelity samples.</p>
-      <img src="assets/SkelActRec_Model.jpg" alt="Conditional skeleton diffusion architecture (see Fig. 2 in the paper)" width="1898" height="963" loading="lazy">
+      <a href="assets/SkelActRec_Model.jpg" target="_blank" rel="noopener" title="Open the full-size figure"><img src="assets/web/SkelActRec_Model.jpg" alt="Conditional skeleton diffusion architecture (see Fig. 2 in the paper)" width="1898" height="963" loading="lazy"></a>
     </div>
   </div>
   </section>
@@ -351,7 +351,7 @@
     <div class="hero-body">
       <h2 class="title is-3">HumanAct12 Visualisation</h2>
       <p class="figure-caption">Visualisation of HumanAct12 dataset</p>
-      <img src="assets/SkelActRec_HumanAct12l.jpg" alt="Visualisation of HumanAct12 dataset." width="5500" height="3969" loading="lazy">
+      <a href="assets/SkelActRec_HumanAct12l.jpg" target="_blank" rel="noopener" title="Open the full-size figure"><img src="assets/web/SkelActRec_HumanAct12l.jpg" alt="Visualisation of HumanAct12 dataset." width="1920" height="1385" loading="lazy"></a>
     </div>
   </div>
   </section>
@@ -361,7 +361,7 @@
     <div class="hero-body">
       <h2 class="title is-3">NTURGB-D Visualisation</h2>
       <p class="figure-caption">Visualisation of Refined NTURGB-D dataset.</p>
-      <img src="assets/SkelActRec_NTURGB-D.jpg" alt="Visualisation of Refined NTURGB-D dataset." width="5500" height="1695" loading="lazy">
+      <a href="assets/SkelActRec_NTURGB-D.jpg" target="_blank" rel="noopener" title="Open the full-size figure"><img src="assets/web/SkelActRec_NTURGB-D.jpg" alt="Visualisation of Refined NTURGB-D dataset." width="1920" height="591" loading="lazy"></a>
     </div>
   </div>
   </section>
